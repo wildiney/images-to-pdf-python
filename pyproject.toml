@@ -1,16 +1,11 @@
-[tool.poetry]
+[project]
 name = "combine-images-to-pdf"
 version = "0.1.0"
 description = ""
-authors = ["Wildiney Di Masi <wildiney@gmail.com>"]
+authors = [{ name = "Wildiney Di Masi", email = "wildiney@gmail.com" }]
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.10"
-pillow = "^10.4.0"
-reportlab = "^4.2.5"
-
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=13.0.0",
+    "reportlab>=4.2.5",
+]
